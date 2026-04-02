@@ -173,7 +173,6 @@ const App = () => {
       <h1 className='text-3xl flex items-center justify-center font-bold p-6'>DIESEL CONSUMPTION</h1>
 
       <div className='grid grid-cols-2 md:grid-cols-4 gap-4 my-6 justify-center text-center'>
-<h1 className="text-2xl text-black">Chisom Biose</h1>
        {/* <p>KPI count: {kpi.length}</p>
       <p>Diesel count: {dieselData.length}</p>  
       grid grid-cols-2 md:grid-cols-4 gap-4 my-6
